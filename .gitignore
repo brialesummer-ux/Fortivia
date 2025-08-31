@@ -1,0 +1,10 @@
+venv/
+fortivia_env/
+build/
+dist/
+.vscode/
+*.spec
+*.log
+*.tmp
+Thumbs.db
+Desktop.ini
